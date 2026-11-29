@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-state-archive"
+kind = "cli_tool"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-state-archive"
+license = "GPL-3.0-or-later"
+description = "SigmaOS system state backup/restore — timestamped compressed archives with rotation."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["state_archive"]
+depends_on = ["sigmaos-snapshot"]
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean; subcommands verified"
+next_milestone = "VM profile presets"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]
