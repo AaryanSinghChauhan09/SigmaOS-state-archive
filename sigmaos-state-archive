@@ -52,6 +52,7 @@ case "$cmd" in
     create)
         need_root
         name="${2:-state-$(ts)}"
+        [[ "$name" =~ ^[a-zA-Z0-9._-]+$ ]] || { echo "[state-archive] invalid archive name: $name" >&2; exit 2; }
         mkdir -p "$STORE"
 
         case "$BACKEND" in
@@ -108,6 +109,7 @@ case "$cmd" in
         need_root
         name="${2:-}"
         [[ -n "$name" ]] || { echo "[state-archive] usage: sigmaos-state-archive restore <name>" >&2; exit 2; }
+        [[ "$name" =~ ^[a-zA-Z0-9._-]+$ ]] || { echo "[state-archive] invalid archive name: $name" >&2; exit 2; }
 
         case "$BACKEND" in
             borg)
