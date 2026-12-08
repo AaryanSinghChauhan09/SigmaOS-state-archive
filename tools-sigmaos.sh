@@ -1,17 +1,68 @@
 #!/usr/bin/env bash
-# tools-sigmaos.sh v2.1 — SigmaOS interconnect commands
+# SPDX-License-Identifier: GPL-3.0-or-later
+# tools-sigmaos.sh - SigmaOS component interconnect tool
 
 set -euo pipefail
 
-case "${1:-help}" in
-  info)    echo "SigmaOS-state-archive: system state backup/restore with tar/borg/restic backends" ;;
-  test)    bash -n sigmaos-state-archive && ./sigmaos-state-archive --help ;;
-  build)   echo "No build step - bash script" ;;
-  sync)    git pull && git push ;;
-  deps)    echo "bash, tar, zstd, borg (optional), restic (optional)" ;;
-  peers)   echo "SigmaOS-snapshot SigmaOS-timeshift SigmaOS-ISO" ;;
-  link)    echo "https://github.com/AaryanSinghChauhan09/SigmaOS-state-archive" ;;
-  status)  bash -n sigmaos-state-archive && echo "syntax valid" ;;
-  check)   bash -n sigmaos-state-archive ;;
-  *)       echo "SigmaOS-state-archive v2.1 interconnect: info|test|build|sync|deps|peers|link|status|check" ;;
-esac
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+COMPONENT_NAME="sigmaos-state-archive"
+
+usage() {
+    cat <<USAGE
+Usage: $0 <command> [args...]
+
+Commands:
+  install     Install this component
+  uninstall   Remove this component
+  status      Show component status
+  info        Show component information
+  help        Show this help
+
+Examples:
+  $0 install
+  $0 status
+  $0 info
+USAGE
+}
+
+cmd_install() {
+    echo "Installing $COMPONENT_NAME..."
+    sudo install -m 755 "$SCRIPT_DIR/sigmaos-state-archive" /usr/local/bin/
+    echo "Installed $COMPONENT_NAME to /usr/local/bin/"
+}
+
+cmd_uninstall() {
+    echo "Uninstalling $COMPONENT_NAME..."
+    sudo rm -f "/usr/local/bin/sigmaos-state-archive"
+    echo "Uninstalled $COMPONENT_NAME"
+}
+
+cmd_status() {
+    if command -v sigmaos-state-archive >/dev/null 2>&1; then
+        echo "$COMPONENT_NAME is installed"
+        sigmaos-state-archive --help 2>/dev/null | head -5 || true
+    else
+        echo "$COMPONENT_NAME is not installed"
+    fi
+}
+
+cmd_info() {
+    echo "Component: $COMPONENT_NAME"
+    echo "Description: SigmaOS system state backup/restore — timestamped compressed archives with rotation."
+    echo "Type: cli_tool"
+    echo "Version: 1.0.0"
+    echo "License: GPL-3.0-or-later"
+}
+
+main() {
+    case "${1:-help}" in
+        install)   cmd_install ;;
+        uninstall) cmd_uninstall ;;
+        status)    cmd_status ;;
+        info)      cmd_info ;;
+        help|--help|-h) usage ;;
+        *) echo "Unknown command: $1" >&2; usage; exit 1 ;;
+    esac
+}
+
+main "$@"
