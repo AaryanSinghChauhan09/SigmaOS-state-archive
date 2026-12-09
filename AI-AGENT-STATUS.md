@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Shell tool(s): sigmaos-state-archive
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** tools-sigmaos.sh: replace stub with working interconnect tool (23 hours ago)
+- **Last commit:** docs: add AI-AGENT-STATUS.md (generated component status + agent rules) (3 hours ago)
 - **Working tree:** clean
 
 ## Connection status
