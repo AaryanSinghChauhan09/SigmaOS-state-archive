@@ -1,6 +1,6 @@
 ---
 name: sigmaos-state-archive-maintenance
-description: Maintain SigmaOS-state-archive (sigmaos): SigmaOS system state backup/restore — timestamped compressed archives with rotation.
+description: "Maintain SigmaOS-state-archive (sigmaos): SigmaOS system state backup/restore — timestamped compressed archives with rotation."
 ---
 
 # SigmaOS-state-archive Maintenance & Parity Skill
