@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-state-archive
 - **Description:** SigmaOS system state backup/restore — timestamped compressed archives with rotation.
-- **Implementation:** shell tool(s): `sigmaos-state-archive`
+- **Implementation:** 2 shell script(s), ~111 LOC + shell tool(s): `sigmaos-state-archive`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
+- **Last commit:** docs: describe both Arch and Debian base tracks (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
