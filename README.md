@@ -55,6 +55,6 @@ bash -n sigmaos-state-archive
 
 ## See Also
 
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — The shipping Arch-based distribution image
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — The shipping distribution images (Arch + Debian trixie tracks)
 - [SigmaOS-snapshot](https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot) — Btrfs snapshot management
 - [SigmaOS-timeshift](https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift) — Copy engine for snapshots
