@@ -4,7 +4,7 @@ SigmaOS system state backup/restore — timestamped compressed archives with rot
 
 ## Overview
 
-`SigmaOS-state-archive` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-state-archive` — SigmaOS system state backup/restore — timestamped compressed archives with rotation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
