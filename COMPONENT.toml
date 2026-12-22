@@ -18,8 +18,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["state_archive"]
-depends_on = ["sigmaos-snapshot"]
-
+depends_on = ["SigmaOS-snapshot"]
 [maturity]
 status = "Stable"
 test_evidence = "bash -n clean; subcommands verified"
