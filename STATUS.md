@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  state_archive
+- Provides:  `state_archive`
 - Depends on:  sigmaos-snapshot
 - Interconnect hook: `tools-sigmaos.sh`
 
