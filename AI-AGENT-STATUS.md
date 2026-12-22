@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** state_archive
-- **Depends on:** sigmaos-snapshot
+- **Depends on:** SigmaOS-snapshot
 
 ## What's next
 
