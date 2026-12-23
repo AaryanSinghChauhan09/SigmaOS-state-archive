@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-state-archive"
+name = "SigmaOS-state-archive"
 kind = "cli_tool"
 version = "1.0.0"
 format = "source"
