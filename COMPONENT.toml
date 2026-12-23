@@ -8,6 +8,7 @@ kind = "cli_tool"
 version = "1.0.0"
 format = "source"
 id = "sigmaos-state-archive"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "SigmaOS system state backup/restore — timestamped compressed archives with rotation."
 
