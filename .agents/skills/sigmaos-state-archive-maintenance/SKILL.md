@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-state-archive` code, tests, manifests
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "state_archive" |
-| **Depends on** | "sigmaos-snapshot" |
+| **Depends on** | "SigmaOS-snapshot" |
 
 ## 2. Current Status
 
