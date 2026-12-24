@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-state-archive
-- **Description:** SigmaOS system state backup/restore — timestamped compressed archives with rotation.
+- **Description:** System state backup/restore — timestamped compressed archives with rotation.
 - **Implementation:** 2 shell script(s), ~111 LOC + shell tool(s): `sigmaos-state-archive`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: sync depends_on declarations across status/readme/wiki surfaces (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
